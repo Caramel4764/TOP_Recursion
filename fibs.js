@@ -1,4 +1,9 @@
 function fibs(n){
+  if (n==0) {
+    return [];
+  }else if (n==1) {
+    return [0];
+  }
   let fibArr = [0, 1]
   let i = 2;
   while (i<n) {
@@ -9,7 +14,7 @@ function fibs(n){
 }
 function fibsRec(n){
   if (n==0) {
-    return;
+    return [];
   } else if (n==1) {
     return [0]
   } else if (n==2) {
@@ -20,5 +25,7 @@ function fibsRec(n){
   let sumOfPast = fibsRec(n-1)
   return sumOfPast.concat(sumOfPast[n-2] + sumOfPast[n-3])
 }
-//console.log(fibs(8))
-console.log(fibsRec(7))
+let index = 8
+//testing
+console.log(fibs(index))
+console.log(fibsRec(index))
